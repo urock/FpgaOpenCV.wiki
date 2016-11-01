@@ -2,7 +2,7 @@
 [Media controller interface library](Media controller interface library)
 
 Эта библитека входит в пакет v4l-utils
-http://www.wiki.xilinx.com/V4L-Utils+%26+Libdrm+Build+Instructions
+[http://www.wiki.xilinx.com/V4L-Utils+%26+Libdrm+Build+Instructions](http://www.wiki.xilinx.com/V4L-Utils+%26+Libdrm+Build+Instructions)
 https://www.linuxtv.org/wiki/index.php/V4l-utils
 https://git.linuxtv.org/v4l-utils.git
 
