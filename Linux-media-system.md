@@ -1,5 +1,5 @@
 Вот исходники Media controller interface library (libmediactl)
-http://code.metager.de/source/xref/linux/utils/LinuxTV/v4l-utils/utils/media-ctl/libmediactl.c
+[Media controller interface library](Media controller interface library)
 
 Эта библитека входит в пакет v4l-utils
 http://www.wiki.xilinx.com/V4L-Utils+%26+Libdrm+Build+Instructions
