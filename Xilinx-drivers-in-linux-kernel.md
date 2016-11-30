@@ -9,3 +9,5 @@ https://github.com/Xilinx/linux-xlnx/blob/master/drivers/media/platform/xilinx/x
 https://github.com/Xilinx/linux-xlnx/blob/petalinux-v2013.04/drivers/dma/xilinx/xilinx_axivdma.c  
 при этом если собирать ядро по инструкции  **embv\software\how-to-build-petalinux-image.txt**, то файл локально оказывается другой:  
 `linux-xlnx/drivers/dma/xilinx/xilinx_vdma.c`  
+
+**Это готоворит о том, что наш референс дизайн давно довольно старый, ядро, поддерживаемое Xilinx, на месте не стоит, а активно развивается**  
