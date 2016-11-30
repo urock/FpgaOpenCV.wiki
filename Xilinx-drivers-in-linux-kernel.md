@@ -1,7 +1,7 @@
 строчке из device-tree/vm2m-hls.dti  
 `compatible = "xlnx,v-hls-sobel", "**xlnx,v-hls**`  
 сответствует драйвер из ядра  
-`https://github.com/Xilinx/linux-xlnx/blob/master/drivers/media/platform/xilinx/xilinx-hls.c`  
+https://github.com/Xilinx/linux-xlnx/blob/master/drivers/media/platform/xilinx/xilinx-hls.c
 
 строчке из device-tree/vm2m-hls.dti  
 `compatible = "xlnx,axi-vdma-1.00.a"`  
