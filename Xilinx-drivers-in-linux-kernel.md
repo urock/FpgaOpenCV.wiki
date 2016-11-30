@@ -1,2 +1,2 @@
-строчке из device-tree/vm2m-hls.dti "compatible = "xlnx,v-hls-sobel", "**xlnx,v-hls**"" сответствует драйвер из ядра  
+строчке из device-tree/vm2m-hls.dti "> compatible = "xlnx,v-hls-sobel", "**xlnx,v-hls**"" сответствует драйвер из ядра  
 https://github.com/Xilinx/linux-xlnx/blob/master/drivers/media/platform/xilinx/xilinx-hls.c  
