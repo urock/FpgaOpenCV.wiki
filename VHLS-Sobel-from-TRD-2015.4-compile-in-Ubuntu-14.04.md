@@ -56,12 +56,12 @@
 
 
 скачиваем и устанавливаем из исходников
-wget http://download.osgeo.org/libtiff/tiff-3.9.6.zip
-`unzip tiff-3.9.6.zip`
-`cd tiff-3.9.6`
-`./configure`
-`make`
-`sudo make install`
+`wget http://download.osgeo.org/libtiff/tiff-3.9.6.zip`  
+`unzip tiff-3.9.6.zip`  
+`cd tiff-3.9.6`  
+`./configure`    
+`make`  
+`sudo make install`  
 
 После этого осталась проблема
 `   Generating csim.exe`
