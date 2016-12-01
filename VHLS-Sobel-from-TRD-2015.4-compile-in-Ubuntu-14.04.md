@@ -1,7 +1,7 @@
 Лог сборки Vivado HLS проекта [http://www.wiki.xilinx.com/Zynq+Base+TRD+2015.4](http://www.wiki.xilinx.com/Zynq+Base+TRD+2015.4)
 
 
-1. Первый запуск на компьютер Ubuntu 14.04 без доп библиотек
+Первый запуск на компьютер Ubuntu 14.04 без доп библиотек
 
 `$ cd embv_hls/embv/hardware/vivado_hls/sobel`
 `$ vivado_hls run.tcl -tclargs zc702 200MHz`
@@ -44,13 +44,13 @@
 `collect2: ld returned 1 exit status`
 
 
-2. Установил libjpeg
+Установил libjpeg
 
 `sudo apt-get install libjpeg62`
 
 Стало лучше, jpeg ошибки пропали
 
-3. В Ubuntu 14.04 нет встроенной libtiff версии 3   
+В Ubuntu 14.04 нет встроенной libtiff версии 3   
 `   Generating csim.exe`
 `/usr/bin/ld: warning: libtiff.so.3, needed by /opt/Xilinx/Vivado_HLS/2015.4/lnx64/tools/opencv/libopencv_highgui.so, not found (try using -rpath or -rpath-link)`
 
@@ -72,9 +72,9 @@
 
 и Vivado HLS компиляция и симуляция проходят!   
 
-   Generating csim.exe
-`rows = 1080, cols = 1920, channels = 3, depth = 0`
-`Test Passed!`
+`Generating csim.exe`  
+`rows = 1080, cols = 1920, channels = 3, depth = 0`  
+`Test Passed!`  
 
 
 При этом OpenCV библиотеку никакую ставить не надо.  
