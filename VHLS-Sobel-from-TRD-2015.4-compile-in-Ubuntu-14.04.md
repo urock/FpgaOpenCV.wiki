@@ -18,7 +18,7 @@
 `/opt/Xilinx/Vivado_HLS/2015.4/lnx64/tools/opencv/libopencv_highgui.so: undefined reference to TIFFSetField`
 `/opt/Xilinx/Vivado_HLS/2015.4/lnx64/tools/opencv/libopencv_highgui.so: undefined reference to jpeg_set_quality`
 `/opt/Xilinx/Vivado_HLS/2015.4/lnx64/tools/opencv/libopencv_highgui.so: undefined reference to jpeg_read_header`
-`/opt/Xilinx/Vivado_HLS/2015.4/lnx64/tools/opencv/libopencv_highgui.so: undefined reference to `TIFFClose'`
+`/opt/Xilinx/Vivado_HLS/2015.4/lnx64/tools/opencv/libopencv_highgui.so: undefined reference to TIFFClose`
 `/opt/Xilinx/Vivado_HLS/2015.4/lnx64/tools/opencv/libopencv_highgui.so: undefined reference to TIFFReadRGBAStrip`
 `/opt/Xilinx/Vivado_HLS/2015.4/lnx64/tools/opencv/libopencv_highgui.so: undefined reference to TIFFGetField`
 `/opt/Xilinx/Vivado_HLS/2015.4/lnx64/tools/opencv/libopencv_highgui.so: undefined reference to jpeg_alloc_huff_table`
