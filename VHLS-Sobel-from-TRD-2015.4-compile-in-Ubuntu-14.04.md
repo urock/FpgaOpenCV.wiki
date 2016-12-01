@@ -51,8 +51,8 @@
 Стало лучше, jpeg ошибки пропали
 
 В Ubuntu 14.04 нет встроенной libtiff версии 3   
-`   Generating csim.exe`
-`/usr/bin/ld: warning: libtiff.so.3, needed by /opt/Xilinx/Vivado_HLS/2015.4/lnx64/tools/opencv/libopencv_highgui.so, not found (try using -rpath or -rpath-link)`
+`   Generating csim.exe`  
+`/usr/bin/ld: warning: libtiff.so.3, needed by`   `/opt/Xilinx/Vivado_HLS/2015.4/lnx64/tools/opencv/libopencv_highgui.so, not found (try using -rpath or -rpath-link)`  
 
 
 скачиваем и устанавливаем из исходников  
@@ -64,8 +64,8 @@
 `sudo make install`  
 
 После этого осталась проблема  
-`   Generating csim.exe`
-`./csim.exe: error while loading shared libraries: libtiff.so.3: cannot open shared object file: No such file or directory`
+`   Generating csim.exe`  
+`./csim.exe: error while loading shared libraries: libtiff.so.3: cannot open shared object file: No such file or directory`  
 
 Даем команду   
 `$ sudo ldconfig`
