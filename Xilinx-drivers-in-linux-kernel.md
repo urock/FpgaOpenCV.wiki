@@ -10,4 +10,8 @@ https://github.com/Xilinx/linux-xlnx/blob/petalinux-v2013.04/drivers/dma/xilinx/
 при этом если собирать ядро по инструкции  **embv\software\how-to-build-petalinux-image.txt**, то файл локально оказывается другой:  
 `linux-xlnx/drivers/dma/xilinx/xilinx_vdma.c`  
 
+
+./drivers/media/platform/xilinx/xilinx-vipp.c:668:	{ .compatible = "xlnx,video" },   
+
+
 **Это готоворит о том, что наш референс дизайн давно довольно старый, ядро, поддерживаемое Xilinx, на месте не стоит, а активно развивается**  
