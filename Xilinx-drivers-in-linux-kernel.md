@@ -13,5 +13,9 @@ https://github.com/Xilinx/linux-xlnx/blob/petalinux-v2013.04/drivers/dma/xilinx/
 
 ./drivers/media/platform/xilinx/xilinx-vipp.c:668:	{ .compatible = "xlnx,video" },   
 
+https://www.xilinx.com/support/documentation/ip_documentation/axi_videoip/v1_0/ug934_axi_videoIP.pdf  
+http://www.wiki.xilinx.com/Xilinx+V4L2+driver    
+
+
 
 **Это готоворит о том, что наш референс дизайн давно довольно старый, ядро, поддерживаемое Xilinx, на месте не стоит, а активно развивается**  
